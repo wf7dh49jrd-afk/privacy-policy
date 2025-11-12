@@ -1,0 +1,61 @@
+Privacy Policy for WattSeekr
+Last updated: November 12, 2025
+
+1. Overview
+WattSeekr (“we,” “us,” or “our”) provides real‑time electricity price information for ComEd Hourly Pricing customers. We respect your privacy and are committed to protecting it. This policy explains what data we collect, how we use it, and your choices.
+
+2. Information We Collect
+• App Data You Provide
+   • Notification Permissions: If you enable alerts, we store your preference on your device to send local notifications.
+   • Threshold Settings: Your chosen green/yellow/red price thresholds are stored locally on your device (using App Storage) to customize the app and widget.
+• Automatically Collected Data
+   • Usage Logs (on device): The app may keep lightweight, in‑memory or on‑device state (e.g., last fetched prices). This data is not transmitted to us.
+• Third‑Party Services
+   • Google Mobile Ads (AdMob): The app uses Google Mobile Ads to display ads. Google may collect device and usage information to provide and improve ad services, measure performance, and comply with legal obligations. See Google’s Privacy Policy and AdMob/Google Mobile Ads policies for details on what data is collected and how it is used.
+
+3. How We Use Information
+• Provide core features (price display, thresholds, widget).
+• Send optional local alerts on your device when prices meet conditions you set.
+• Display advertising via Google Mobile Ads.
+
+4. Data Storage and Retention
+• Thresholds, preferences, and any cached prices are stored locally on your device.
+• We do not operate our own backend for user accounts or personal data.
+• Third‑party services (e.g., Google Mobile Ads) may store data per their policies.
+
+5. Sharing of Information
+• We do not sell your personal information.
+• We do not share your data with third parties except:
+   • Service Providers: Google Mobile Ads to show ads.
+   • Legal: If required by law or to protect rights and safety.
+
+6. Children’s Privacy
+• WattSeekr is not directed to children under the age of 13. If you believe a child has provided personal information, contact us to request deletion.
+
+7. Your Choices and Controls
+• Notifications: You can enable/disable notifications in the app or in your device settings.
+• Thresholds and Preferences: You can change or reset them at any time in the app.
+• Ads and Tracking: Google may provide choices related to ad personalization. See Google’s Ad Settings and privacy pages for opt‑out options. On iOS, you can also manage tracking permissions in Settings.
+
+8. International Users
+• The app primarily serves users in the United States. Third‑party providers may process data in other countries in accordance with their policies and applicable laws.
+
+9. Security
+• We implement reasonable safeguards to protect information. However, no method of transmission or storage is 100% secure.
+
+10. Changes to This Policy
+• We may update this policy from time to time. We will post the updated policy and revise the “Last updated” date above. Continued use of the app means you accept the updated policy.
+
+11. Contact Us
+If you have questions or requests regarding this Privacy Policy, contact:
+• Email: chad.aden@gmail.com
+• Website/Support: https://github.com/wf7dh49jrd-afk/
+
+Third‑Party Policies
+• Google Privacy Policy: https://policies.google.com/privacy
+• Google AdMob Policy: https://support.google.com/admob/answer/6128543
+• Apple Privacy: https://www.apple.com/legal/privacy/
+
+App‑specific notes for store submission
+• App Privacy (App Store Connect): Indicate use of identifiers and usage data collected by Google Mobile Ads as applicable (e.g., device identifiers for ad delivery/measurement). If you don’t collect data yourself, select “Data collected by third‑party partners” accordingly.
+• IDFA: If you use IDFA via AdMob, answer “Yes” to IDFA and specify the purposes (e.g., “Serve advertisements,” “Measure advertising performance”) in App Store Connect’s questionnaire. If you use ATT, ensure you present the ATT prompt if needed and explain the benefit to users.
